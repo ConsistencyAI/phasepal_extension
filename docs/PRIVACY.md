@@ -55,10 +55,13 @@ The manifest and permission list should be reviewed with each release.
 The use of information received from Google APIs will adhere to the Chrome Web
 Store User Data Policy, including the Limited Use requirements.
 
-The extension-specific public policy is at
-[the GitHub Pages privacy page](https://consistencyai.github.io/phasepal_extension/privacy/).
+The Chrome Web Store links to the
+[Music Bridge privacy policy](https://consistencyai.github.io/phasepal_extension/privacy/).
 Its source is `privacy/index.html` in this directory. Recheck the deployed page
 and its consistency with the packaged version before store submission.
+
+For help with the extension, see [setup](https://consistencyai.github.io/phasepal_extension/)
+and [support](https://consistencyai.github.io/phasepal_extension/#support).
 
 ## Storage and network boundary
 
